@@ -1,0 +1,36 @@
+# 模型权重
+*.pth
+*.pt
+*.ckpt
+
+# 实验日志和输出
+logs/
+output/
+
+# 数据集（从网络下载，不需要上传）
+PennFudanPed/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 环境
+.env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+*.ipynb_checkpoints/
+
+# UV
+uv.lock
